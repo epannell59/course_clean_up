@@ -1,0 +1,1073 @@
+{
+  "course_id": 1005731,
+  "summary": {
+    "total_pages": 32,
+    "unused_pages_count": 9,
+    "total_files": 161,
+    "unused_files_count": 157,
+    "total_quizzes": 14,
+    "unused_quizzes_count": 8,
+    "total_discussions": 13,
+    "unused_discussions_count": 3
+  },
+  "unused_items": {
+    "pages": [
+      {
+        "url": "collin-college-default-home-2",
+        "title": "Collin College Default Home",
+        "body": "<h2 style=\"text-align: center;\"><img id=\"78631600\" src=\"https://collin.instructure.com/courses/1005731/files/98299855/preview?verifier=kCugbhXIUitEuFXoWQ1waylfyAcQQ9WaKkLRlVeZ\" alt=\"Collin College Logo with Border\" width=\"217\" height=\"121\" data-api-endpoint=\"https://collin.instructure.com/api/v1/courses/1005731/files/98299855\" data-api-returntype=\"File\" loading=\"lazy\"></h2>\n<hr>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Course Information: Course Subject, Course Number and Course Section</strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Instructor: </strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Telephone: </strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Email:</strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Office Hours: </strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Course Syllabus: See Concourse Syllabus in the Course Navigation</strong></span><strong></strong></p>\n<hr>\n<p style=\"text-align: left;\"><strong>This course includes distance learning components which may contain links to Web sites operated and maintained by other public or private entities. While Collin College instructors provide link information to these sites, the College assumes no responsibility for the privacy practices or the content of such Web sites. It is recommended that users consider the individual privacy policy statements of each web site they visit.</strong></p>\n<p style=\"text-align: left;\"><strong>Copyright: Materials used in connection with this course may be subject to copyright protection.</strong></p>"
+      },
+      {
+        "url": "collin-college-default-home",
+        "title": "Collin College Default Home",
+        "body": "<h2 style=\"text-align: center;\"><img id=\"78631600\" src=\"https://collin.instructure.com/courses/1005731/files/98299859/preview?verifier=PPipZMo8CJOIjGoiF1gIRvSq5P3G8kDX1UVxx71m\" alt=\"Collin College Logo with Border\" width=\"217\" height=\"121\" data-api-endpoint=\"https://collin.instructure.com/api/v1/courses/1005731/files/98299859\" data-api-returntype=\"File\" loading=\"lazy\"></h2>\n<hr>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Course Information: Course Subject, Course Number and Course Section</strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Instructor: </strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Telephone: </strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Email:</strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Office Hours: </strong></span></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 14pt;\"><strong>Course Syllabus: See Concourse Syllabus in the Course Navigation</strong></span><strong></strong></p>\n<hr>\n<p style=\"text-align: left;\"><strong>This course includes distance learning components which may contain links to Web sites operated and maintained by other public or private entities. While Collin College instructors provide link information to these sites, the College assumes no responsibility for the privacy practices or the content of such Web sites. It is recommended that users consider the individual privacy policy statements of each web site they visit.</strong></p>\n<p style=\"text-align: left;\"><strong>Copyright: Materials used in connection with this course may be subject to copyright protection.</strong></p>"
+      },
+      {
+        "url": "course-info",
+        "title": "Course Info",
+        "body": "<div style=\"background-color: #001d5c; color: white; padding: 1%; font-size: 1em;\">\n<h2>Beginning Web Programming</h2>\n</div>\n<div class=\"content-box\">\n<div class=\"grid-row\">\n<div class=\"col-xs-12 col-md-6\">\n<div class=\"styleguide-section__grid-demo-element\">\n<h4>Course Book and Software</h4>\n<ul>\n<li>No Textbook required</li>\n<li>Required text or web editor for coding. Recommended editor is Visual Studio Code (not Visual Studio IDE).</li>\n<li>Current version of Google Chrome, Firefox or Safari browser. It is strongly recommended not to use Microsoft Edge as your development browser.</li>\n</ul>\n</div>\n</div>\n<div class=\"col-xs-12 col-md-6\">\n<div class=\"styleguide-section__grid-demo-element\">\n<h4>Instructor Contact Information</h4>\n<ul>\n<li>&lt;&lt;instructor name&gt;&gt;</li>\n<li>&lt;&lt;instructor office&gt;&gt;</li>\n<li>E-mail: &lt;&lt;instructor e-mail and/or phone&gt;&gt;</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<div class=\"content-box\">\n<div class=\"grid-row\" style=\"min-height: 100%; height: 100%; background-color: #eeeeee; padding: 1%;\">\n<div class=\"col-xs-12 col-md-6\">\n<div class=\"styleguide-section__grid-demo-element\">\n<h4>Online Office Hours and&nbsp;Room Link&nbsp;</h4>\n<ul>\n<li>&lt;&lt;office hours&gt;&gt;</li>\n</ul>\n</div>\n</div>\n<div class=\"col-xs-12 col-md-6\">\n<div class=\"styleguide-section__grid-demo-element\">\n<h4>Tutor--Matt Funk (Plano campus, J119)</h4>\n<ul>\n<li>&lt;&lt;tutor hours&gt;&gt;</li>\n</ul>\n</div>\n</div>\n</div>\n</div>"
+      },
+      {
+        "url": "css-recording",
+        "title": "CSS Recording",
+        "body": "<p><iframe class=\"lti-embed\" style=\"width: 800px; height: 880px;\" src=\"https://collin.instructure.com/courses/1005731/external_tools/retrieve?display=borderless&amp;url=https%3A%2F%2Fcollin.instructuremedia.com%2Flti%2Flaunch%3Fcustom_arc_display_download%3Dtrue%26custom_arc_launch_type%3Dembed%26custom_arc_media_id%3Dd50eab45-2a74-41f4-a949-1d963ed9a74b-55757\" width=\"800\" height=\"880\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" allow=\"geolocation *; microphone *; camera *; midi *; encrypted-media *; autoplay *; clipboard-write *; display-capture *\" loading=\"lazy\"></iframe></p>"
+      },
+      {
+        "url": "html-practice",
+        "title": "HTML practice",
+        "body": ""
+      },
+      {
+        "url": "optional-fyi-sample-of-css-media-query-with-flexbox",
+        "title": "(Optional--FYI) Sample of CSS Media Query with flexbox",
+        "body": "<p>/* Default styles for larger screens */<br>body {<br>&nbsp; font-size: 16px;<br>&nbsp; background-color: white;<br>}</p>\n<p>.container {<br>&nbsp; width: 80%;<br>&nbsp; margin: 0 auto;<br>&nbsp; display: flex;<br>&nbsp; flex-direction: row;<br>&nbsp; justify-content: space-around;<br>}</p>\n<p>.box {<br>&nbsp; width: 30%;<br>&nbsp; padding: 20px;<br>&nbsp; border: 1px solid #ccc;<br>}</p>\n<p>/* Media query for screens with a maximum width of 768px (tablets) */<br>@media (max-width: 768px) {<br>&nbsp; body {<br>&nbsp; &nbsp; font-size: 14px;<br>&nbsp; &nbsp; background-color: lightblue;<br>&nbsp; }</p>\n<p>&nbsp; .container {<br>&nbsp; &nbsp; flex-direction: column; /* Stack boxes vertically */<br>&nbsp; &nbsp; width: 90%;<br>&nbsp; }</p>\n<p>&nbsp; .box {<br>&nbsp; &nbsp; width: 90%; /* Boxes take up more width on smaller screens */<br>&nbsp; &nbsp; margin-bottom: 10px;<br>&nbsp; }<br>}</p>\n<p>/* Media query for screens with a maximum width of 480px (mobile phones) */<br>@media (max-width: 480px) {<br>&nbsp; body {<br>&nbsp; &nbsp; font-size: 12px;<br>&nbsp; &nbsp; background-color: lightgreen;<br>&nbsp; }</p>\n<p>&nbsp; .box {<br>&nbsp; &nbsp; padding: 10px;<br>&nbsp; }<br>}</p>\n<p>/* Media query for screens with a minimum width of 1200px (large desktops) */<br>@media (min-width: 1200px) {<br>&nbsp; body {<br>&nbsp; &nbsp; background-color: lightyellow;<br>&nbsp; }</p>\n<p>&nbsp; .box {<br>&nbsp; &nbsp; border: 2px solid black;<br>&nbsp; }<br>}</p>\n<p>/* Media query to change layout based on device orientation */<br>@media (orientation: portrait) {<br>&nbsp; &nbsp; .container{<br>&nbsp; &nbsp; &nbsp; &nbsp; flex-direction: column;<br>&nbsp; &nbsp; }<br>}</p>\n<p data-sourcepos=\"71:1-71:16\"><strong>Explanation:</strong></p>\n<ul data-sourcepos=\"73:1-87:0\">\n<li data-sourcepos=\"73:1-74:100\"><strong>Default Styles:</strong>\n<ul data-sourcepos=\"74:5-74:100\">\n<li data-sourcepos=\"74:5-74:100\">The code outside the <code>@media</code> rules defines the default styles that apply to all screen sizes.</li>\n</ul>\n</li>\n<li data-sourcepos=\"75:1-77:162\"><strong><code>@media (max-width: 768px)</code>:</strong>\n<ul data-sourcepos=\"76:5-77:162\">\n<li data-sourcepos=\"76:5-76:102\">This media query applies styles when the screen width is 768 pixels or less (typically tablets).</li>\n<li data-sourcepos=\"77:5-77:162\">It changes the <code>body</code>'s <code>font-size</code> and <code>background-color</code>, and also changes the flex direction of the container, and changes the width of the box elements.</li>\n</ul>\n</li>\n<li data-sourcepos=\"78:1-80:80\"><strong><code>@media (max-width: 480px)</code>:</strong>\n<ul data-sourcepos=\"79:5-80:80\">\n<li data-sourcepos=\"79:5-79:108\">This media query applies styles when the screen width is 480 pixels or less (typically mobile phones).</li>\n<li data-sourcepos=\"80:5-80:80\">It further reduces the <code>body</code>'s <code>font-size</code> and adjusts the <code>box</code> padding.</li>\n</ul>\n</li>\n<li data-sourcepos=\"81:1-83:86\"><strong><code>@media (min-width: 1200px)</code>:</strong>\n<ul data-sourcepos=\"82:5-83:86\">\n<li data-sourcepos=\"82:5-82:110\">This media query applies styles when the screen width is 1200 pixels or more (typically large desktops).</li>\n<li data-sourcepos=\"83:5-83:86\">It changes the background color of the body, and the border of the box elements.</li>\n</ul>\n</li>\n<li data-sourcepos=\"84:1-87:0\"><strong><code>@media (orientation: portrait)</code>:</strong>\n<ul data-sourcepos=\"85:5-87:0\">\n<li data-sourcepos=\"85:5-85:74\">This media query applies styles when the device is in portrait mode.</li>\n<li data-sourcepos=\"86:5-87:0\">It changes the flex direction of the container.</li>\n</ul>\n</li>\n</ul>\n<p data-sourcepos=\"88:1-88:15\"><strong>Key Points:</strong></p>\n<ul data-sourcepos=\"90:1-100:108\">\n<li data-sourcepos=\"90:1-90:67\"><strong><code>max-width</code>:</strong> Targets screen widths <em>up to</em> a specified value.</li>\n<li data-sourcepos=\"91:1-91:76\"><strong><code>min-width</code>:</strong> Targets screen widths <em>from</em> a specified value and above.</li>\n<li data-sourcepos=\"92:1-92:59\"><strong><code>orientation</code>:</strong> targets the orientation of the device.</li>\n<li data-sourcepos=\"93:1-95:142\"><strong>Order Matters:</strong>\n<ul data-sourcepos=\"94:5-95:142\">\n<li data-sourcepos=\"94:5-94:68\">Media queries are applied in the order they appear in the CSS.</li>\n<li data-sourcepos=\"95:5-95:142\">It's common to place the default styles first, followed by media queries for progressively smaller screen sizes (mobile-first approach).</li>\n</ul>\n</li>\n<li data-sourcepos=\"96:1-98:76\"><strong>Specificity:</strong>\n<ul data-sourcepos=\"97:5-98:76\">\n<li data-sourcepos=\"97:5-97:62\">Media queries don't change the specificity of CSS rules.</li>\n<li data-sourcepos=\"98:5-98:76\">If you have conflicting styles, the most specific rule will still win.</li>\n</ul>\n</li>\n<li data-sourcepos=\"99:1-100:108\"><strong>Testing:</strong>\n<ul data-sourcepos=\"100:5-100:108\">\n<li data-sourcepos=\"100:5-100:108\">Use browser developer tools to simulate different screen sizes and test your media queries thoroughly.</li>\n</ul>\n</li>\n</ul>"
+      },
+      {
+        "url": "recording-week-1-zoom-session",
+        "title": "Recording Week 1 Zoom Session",
+        "body": "<p><iframe class=\"lti-embed\" style=\"width: 800px; height: 880px;\" src=\"https://collin.instructure.com/courses/1005731/external_tools/retrieve?display=borderless&amp;url=https%3A%2F%2Fcollin.instructuremedia.com%2Flti%2Flaunch%3Fcustom_arc_display_download%3Dtrue%26custom_arc_launch_type%3Dembed%26custom_arc_media_id%3D6439bff3-6ecc-4671-b3e5-662754a409de-54910\" width=\"800\" height=\"880\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" allow=\"geolocation *; microphone *; camera *; midi *; encrypted-media *; autoplay *; clipboard-write *; display-capture *\" loading=\"lazy\"></iframe></p>"
+      },
+      {
+        "url": "recordings-week-8",
+        "title": "Recordings--Week 8",
+        "body": "<p>In-class recoding -- Part 1</p>\n<p><iframe class=\"lti-embed\" style=\"width: 800px; height: 880px;\" title=\"flexbox_1_in-class\" src=\"https://collin.instructure.com/courses/1005731/external_tools/retrieve?display=borderless&amp;url=https%3A%2F%2Fcollin.instructuremedia.com%2Flti%2Flaunch%3Fcustom_arc_display_download%3Dtrue%26custom_arc_launch_type%3Dembed%26custom_arc_media_id%3D6ae1c1f3-e171-42be-a19e-0998944affb9-57384\" width=\"800\" height=\"880\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" allow=\"geolocation *; microphone *; camera *; midi *; encrypted-media *; autoplay *; clipboard-write *; display-capture *\" loading=\"lazy\"></iframe></p>\n<p>&nbsp;</p>\n<p>In-class recording--Part 2</p>\n<p><iframe class=\"lti-embed\" style=\"width: 800px; height: 880px;\" title=\"flexbox_2_in-class\" src=\"https://collin.instructure.com/courses/1005731/external_tools/retrieve?display=borderless&amp;url=https%3A%2F%2Fcollin.instructuremedia.com%2Flti%2Flaunch%3Fcustom_arc_display_download%3Dtrue%26custom_arc_launch_type%3Dembed%26custom_arc_media_id%3D84ece2d0-5288-47c4-8dc4-58d99b195941-57385\" width=\"800\" height=\"880\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" allow=\"geolocation *; microphone *; camera *; midi *; encrypted-media *; autoplay *; clipboard-write *; display-capture *\" loading=\"lazy\"></iframe></p>"
+      },
+      {
+        "url": "wednesday-meeting-information-online",
+        "title": "Wednesday Meeting Information (online)",
+        "body": "<p>We will meeting online on Wednesday.</p>\n<ul>\n<li>Wednesday 8/24 ONLINE in Zoom--<a class=\"inline_disabled\" href=\"https://us02web.zoom.us/j/83055912063\" target=\"_blank\">https://us02web.zoom.us/j/83055912063</a></li>\n</ul>"
+      }
+    ],
+    "files": [
+      {
+        "id": 98299724,
+        "display_name": "2a03280c-13cf-442e-8980-19f3e336b5f7.PNG",
+        "url": "https://collin.instructure.com/files/98299724/download?download_frd=1&verifier=tegZ2fEBYbzYvVhT0YbQmuu1KAQDLOZ2KOn6TjqE",
+        "folder_id": 9635131
+      },
+      {
+        "id": 98299792,
+        "display_name": "3ed432df-dc25-4f18-8aef-86ddda5e8d3e.PNG",
+        "url": "https://collin.instructure.com/files/98299792/download?download_frd=1&verifier=kOoWr81aV3KOUMcGqzqbuoLv9i44FmAbV4TNHQGt",
+        "folder_id": 9635135
+      },
+      {
+        "id": 98299754,
+        "display_name": "5a28a0d3-30b4-4691-a327-5820abbf85e5.PNG",
+        "url": "https://collin.instructure.com/files/98299754/download?download_frd=1&verifier=lfsZucGsadmHGholVkh0zNPaaVMjr7MbhqjXn8dv",
+        "folder_id": 9635133
+      },
+      {
+        "id": 98299760,
+        "display_name": "9f990770-5a6c-4d1d-a4e7-53cf5460edcf.PNG",
+        "url": "https://collin.instructure.com/files/98299760/download?download_frd=1&verifier=L7R46qla3GmZjzbRUOjGQVxNMHHrtiaDnxwvIkQ2",
+        "folder_id": 9635139
+      },
+      {
+        "id": 98299732,
+        "display_name": "2351c208-6227-4263-877b-b8fecbf10229.PNG",
+        "url": "https://collin.instructure.com/files/98299732/download?download_frd=1&verifier=0IujY9MLWY8kIlUJZluveoqqIqUI17QvTuynZMcs",
+        "folder_id": 9635135
+      },
+      {
+        "id": 98299718,
+        "display_name": "9383f380-cb41-4b5d-bcc0-3cfb1760a0d9.PNG",
+        "url": "https://collin.instructure.com/files/98299718/download?download_frd=1&verifier=xoeDrh7fkUlwmyrJjEGQMGeZgNGazaiCAZxsbieO",
+        "folder_id": 9635131
+      },
+      {
+        "id": 98299727,
+        "display_name": "4367191b-81ff-4172-b11e-4a1395fef3e4.PNG",
+        "url": "https://collin.instructure.com/files/98299727/download?download_frd=1&verifier=e2rCSFMTOq2vlMQtwq9fdA2WPeCCUMzmp4xEl3Z0",
+        "folder_id": 9635133
+      },
+      {
+        "id": 98299805,
+        "display_name": "9781305503939_t1.pptx",
+        "url": "https://collin.instructure.com/files/98299805/download?download_frd=1&verifier=hkzMAsOq1nFDV0iKHWhoVUOrqLMSrt7FEl0Ct56r",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299742,
+        "display_name": "a2c8edfe-eb58-4380-a583-6a43a2ba822f.PNG",
+        "url": "https://collin.instructure.com/files/98299742/download?download_frd=1&verifier=GmcOkD09yWMXx43R9v42cKoZsoUc9DAR5JiQGefY",
+        "folder_id": 9635137
+      },
+      {
+        "id": 98299736,
+        "display_name": "a5d2c50f-4b7f-457c-8300-9ed54fd2bacc.PNG",
+        "url": "https://collin.instructure.com/files/98299736/download?download_frd=1&verifier=HYGSB44cN96eqtlUA3mMTKZWd0J2KCwhoPHgCafX",
+        "folder_id": 9635137
+      },
+      {
+        "id": 98299782,
+        "display_name": "aspens_maryE.jpg",
+        "url": "https://collin.instructure.com/files/98299782/download?download_frd=1&verifier=h4u05jvGzmOzLed4IzpFvROpZXIQCTYmD7QRO4vn",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299852,
+        "display_name": "aspens_maryE.jpg",
+        "url": "https://collin.instructure.com/files/98299852/download?download_frd=1&verifier=vaVZprxIfHhhgJs6SxeSHkK6y54NXihkAzP6ozMi",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299730,
+        "display_name": "Assignment1.pdf",
+        "url": "https://collin.instructure.com/files/98299730/download?download_frd=1&verifier=aSW4jeyn5l3IViwiUwh8owJCUQ5JZdvBrYIwwkkQ",
+        "folder_id": 9635126
+      },
+      {
+        "id": 98299823,
+        "display_name": "Assignment2.pdf",
+        "url": "https://collin.instructure.com/files/98299823/download?download_frd=1&verifier=0DzKAiV4EzLK09oP6G0QanD1a5v0RIL02q6WGG6V",
+        "folder_id": 9635126
+      },
+      {
+        "id": 98299749,
+        "display_name": "Assignment3.pdf",
+        "url": "https://collin.instructure.com/files/98299749/download?download_frd=1&verifier=Iwfb2kjEa1Me5eZcDXo8VW0PUrMjSiD2kI85TJfJ",
+        "folder_id": 9635126
+      },
+      {
+        "id": 98299779,
+        "display_name": "Assignment4.pdf",
+        "url": "https://collin.instructure.com/files/98299779/download?download_frd=1&verifier=ZLlYQScXvog4zttxFQ7U9HQ6GDFLZrZNp2kvqZ0h",
+        "folder_id": 9635126
+      },
+      {
+        "id": 98299844,
+        "display_name": "Assignment5.pdf",
+        "url": "https://collin.instructure.com/files/98299844/download?download_frd=1&verifier=hLhVcPyb0l5Zs9sIjQm4dOI08PjFZFz4TD6W9gzp",
+        "folder_id": 9635126
+      },
+      {
+        "id": 98299755,
+        "display_name": "b9dd4d27-73c1-450c-9962-f62a06ab4532.PNG",
+        "url": "https://collin.instructure.com/files/98299755/download?download_frd=1&verifier=qOTUh2EcIXwggxaz03mv3plBrANToYJdAXzAh32U",
+        "folder_id": 9635133
+      },
+      {
+        "id": 98299746,
+        "display_name": "background1.jpg",
+        "url": "https://collin.instructure.com/files/98299746/download?download_frd=1&verifier=V42Mbieik6g1MOWiAl6zaL8GzU8eBuFbPt1y2LrT",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299865,
+        "display_name": "Basic HTML ITSE1311.pptx",
+        "url": "https://collin.instructure.com/files/98299865/download?download_frd=1&verifier=NpJNRFkd8FahNM8MTaFu7QvH5pemv0O3Fb1JIrW4",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299717,
+        "display_name": "Basic HTML.pptx",
+        "url": "https://collin.instructure.com/files/98299717/download?download_frd=1&verifier=nZ6gSVjvqDdbZXOJjLbu1xsijgJth4JRR5Awys6K",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299716,
+        "display_name": "cliff.jpg",
+        "url": "https://collin.instructure.com/files/98299716/download?download_frd=1&verifier=ZCdbxcA77Wf98VACibChCmgKcZRFrhEH1q9qcsTJ",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299855,
+        "display_name": "Collin College Logo-1.jpg",
+        "url": "https://collin.instructure.com/files/98299855/download?download_frd=1&verifier=kCugbhXIUitEuFXoWQ1waylfyAcQQ9WaKkLRlVeZ",
+        "folder_id": 9635140
+      },
+      {
+        "id": 98299859,
+        "display_name": "Collin College Logo.jpg",
+        "url": "https://collin.instructure.com/files/98299859/download?download_frd=1&verifier=PPipZMo8CJOIjGoiF1gIRvSq5P3G8kDX1UVxx71m",
+        "folder_id": 9635140
+      },
+      {
+        "id": 98299797,
+        "display_name": "columns example.zip",
+        "url": "https://collin.instructure.com/files/98299797/download?download_frd=1&verifier=SoMlxtSvZ1X242UcwXVNqXzX6Wrk0ZRXee2eR6QO",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299761,
+        "display_name": "countdown.html",
+        "url": "https://collin.instructure.com/files/98299761/download?download_frd=1&verifier=sJUYDsZ0qlJDqlkeOFqnmAw567JkUFpICbCNPc4u",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299868,
+        "display_name": "CSS Basics 2.pptx",
+        "url": "https://collin.instructure.com/files/98299868/download?download_frd=1&verifier=KuYgD253rKYOFeYB6wf4hqoDk96S4x6o2USqicSV",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299861,
+        "display_name": "CSS Basics updated.pptx",
+        "url": "https://collin.instructure.com/files/98299861/download?download_frd=1&verifier=UcTXAFp6uwU8E3qzvpgvrGGBS8iRm1L7DQeIhZL8",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299764,
+        "display_name": "CSS Basics.pptx",
+        "url": "https://collin.instructure.com/files/98299764/download?download_frd=1&verifier=njvrUwyUEbI6JSuNj7xXGc18WjLzuCLM6Hi97ZuO",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299867,
+        "display_name": "CSS Grid.pptx",
+        "url": "https://collin.instructure.com/files/98299867/download?download_frd=1&verifier=qC8vDM76xZP8WCWI81GgdIAIUag7hoquMY2uCFSa",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299784,
+        "display_name": "CSS Review Outline.pdf",
+        "url": "https://collin.instructure.com/files/98299784/download?download_frd=1&verifier=at8wnfXOpHxkY9m9JPaNeug1gPMEsIvz2kCJ8ysU",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299781,
+        "display_name": "css_grid_practice.zip",
+        "url": "https://collin.instructure.com/files/98299781/download?download_frd=1&verifier=GQxlQ9vR0KyKxagCEUU08qjoK8W4f5ISzLLa4eHS",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299770,
+        "display_name": "css_start_itse1311.zip",
+        "url": "https://collin.instructure.com/files/98299770/download?download_frd=1&verifier=G9nRHCr2z6bQlDX33XcAL7dfE9S6kQ5454O4JtdH",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299832,
+        "display_name": "ct_pages.txt",
+        "url": "https://collin.instructure.com/files/98299832/download?download_frd=1&verifier=Bwkyy8ZYkVuVmGQ0OS8dpGzaoei1ZDQKG05PYStw",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299826,
+        "display_name": "ct_photo2.png",
+        "url": "https://collin.instructure.com/files/98299826/download?download_frd=1&verifier=4BNGGfl9XwKYiFjtYlSQ9O01T7ti0ybtiIpN7QZ3",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299819,
+        "display_name": "eap_resized-1.png",
+        "url": "https://collin.instructure.com/files/98299819/download?download_frd=1&verifier=Ch0FlWwvGRde8TVf4GLPmnEOYq8rp2hmXyLDq56P",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299818,
+        "display_name": "eap_resized.png",
+        "url": "https://collin.instructure.com/files/98299818/download?download_frd=1&verifier=Pr5uqLubcIqMOsFezcyVT507yV71jhhcMSnaw5Py",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299768,
+        "display_name": "Exam 2 Review ITSE 1311 F18.pdf",
+        "url": "https://collin.instructure.com/files/98299768/download?download_frd=1&verifier=5Md2LSjPdFFPUZvruuui1Y3YDDKOJveBbgx5M46y",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299822,
+        "display_name": "fab3f61c-cdf4-4c25-8b15-937a4939d88b.PNG",
+        "url": "https://collin.instructure.com/files/98299822/download?download_frd=1&verifier=OjexXIAsvidCGjo2XVq6DOWp6omwZD0GZMAq30yu",
+        "folder_id": 9635133
+      },
+      {
+        "id": 98299824,
+        "display_name": "fall_mountains.jpg",
+        "url": "https://collin.instructure.com/files/98299824/download?download_frd=1&verifier=HRzliqbM9rsKovseKIP4TQtyypIWQtFDCNvba8OD",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299778,
+        "display_name": "ffe35484-d0ea-4bae-9792-f03baafd7602.PNG",
+        "url": "https://collin.instructure.com/files/98299778/download?download_frd=1&verifier=j6Y7OI2uavirmACCqvX9ZpMQUYNJBUxeHMGshpKc",
+        "folder_id": 9635137
+      },
+      {
+        "id": 98299773,
+        "display_name": "finches_start.zip.zip",
+        "url": "https://collin.instructure.com/files/98299773/download?download_frd=1&verifier=aMLr8zBRDzIitBzMup5yPd1qMpJEI7rlGJfh8jwB",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299772,
+        "display_name": "finches.zip",
+        "url": "https://collin.instructure.com/files/98299772/download?download_frd=1&verifier=selfBsWXETnjAxTArG8ruDuIx2veHx19syKT1VYM",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299763,
+        "display_name": "flexbox.pptx",
+        "url": "https://collin.instructure.com/files/98299763/download?download_frd=1&verifier=yLvB762qM0gdJCSQkVsPJ06rQo9mopDkE5uI1W0s",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299860,
+        "display_name": "flexwrap_updated.pptx",
+        "url": "https://collin.instructure.com/files/98299860/download?download_frd=1&verifier=TqRD6Bd9x1qVMGns7ghmA56TUDwHUpJpnhVhStuv",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299711,
+        "display_name": "form_overview.pptx",
+        "url": "https://collin.instructure.com/files/98299711/download?download_frd=1&verifier=8vtymHksKsWQIJ4LBNI4rRROiwa3leCz4LlTgnWz",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299858,
+        "display_name": "gallerycss.pdf",
+        "url": "https://collin.instructure.com/files/98299858/download?download_frd=1&verifier=aejTGau3IWjmhoTgBSgRR8Fw4DdIzSR6y3uCM3Ze",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299857,
+        "display_name": "galleryhtml.pdf",
+        "url": "https://collin.instructure.com/files/98299857/download?download_frd=1&verifier=cmnzgjcr1W7VU1ar9wYndUXXM2427ZC3G72rdZT3",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299769,
+        "display_name": "goat.png",
+        "url": "https://collin.instructure.com/files/98299769/download?download_frd=1&verifier=ojkSGSAaUFnyX2Kn0yrvfAyjbJWLQdCk1H2RnCQP",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299813,
+        "display_name": "graphicsCSS3_shortPPT.pptx",
+        "url": "https://collin.instructure.com/files/98299813/download?download_frd=1&verifier=Fmul6POH3CIVRTplW52NPY3QMzT31Ha7SRLDjLId",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299731,
+        "display_name": "grass_sunset.jpg",
+        "url": "https://collin.instructure.com/files/98299731/download?download_frd=1&verifier=qG7c4Fj3Vz6jE9bZHA8SGUa8gMbvPS2Qvz8WFk4B",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299817,
+        "display_name": "grid_practice.html.pdf",
+        "url": "https://collin.instructure.com/files/98299817/download?download_frd=1&verifier=QbH8c0sXqyBw2smQzksj4n62PbBlwvmLD9S8pDyj",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299720,
+        "display_name": "grid_practice.zip",
+        "url": "https://collin.instructure.com/files/98299720/download?download_frd=1&verifier=1xSX0vywYE4F5qGFr7uUOWnD4fByz06bcLzDDMHq",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299765,
+        "display_name": "grid_practice2.css.pdf",
+        "url": "https://collin.instructure.com/files/98299765/download?download_frd=1&verifier=JL2PmGs0J3CRoSkuJQ756p5rZf4Dcn87ZnWb3H6j",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299835,
+        "display_name": "grid.jpg",
+        "url": "https://collin.instructure.com/files/98299835/download?download_frd=1&verifier=Ef97Bs0F8iteBAMC9vFJZhtpzOjANxmZl5x2VtMC",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299837,
+        "display_name": "GridLayout.pptx",
+        "url": "https://collin.instructure.com/files/98299837/download?download_frd=1&verifier=s2Q72EGFW3WkISggIGWAWGV1fiMixHa30It6we2s",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299816,
+        "display_name": "halloween.html.pdf",
+        "url": "https://collin.instructure.com/files/98299816/download?download_frd=1&verifier=0kcMtC30NrUZ0rGrWIlTGS4WfrHzAnQUcZr5fePH",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299723,
+        "display_name": "indexhtml.pdf",
+        "url": "https://collin.instructure.com/files/98299723/download?download_frd=1&verifier=rBjYX1lA2vagfbActCExCuMUQVdzqNlkdhZXf30h",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299722,
+        "display_name": "ITSE 1311_Exam 3_ReviewF18.pdf",
+        "url": "https://collin.instructure.com/files/98299722/download?download_frd=1&verifier=UC25PUMoTNwC6y71u4nsvrzTXFRL9W0iWHfDq03I",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299780,
+        "display_name": "ITSE 1311_Practice3_instructions_S19-1.pdf",
+        "url": "https://collin.instructure.com/files/98299780/download?download_frd=1&verifier=TdeDpVaJfCPL8LLQWQDYhgXeAZq94tweSXll6M4s",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299740,
+        "display_name": "ITSE 1311_Practice3_instructions_S19.pdf",
+        "url": "https://collin.instructure.com/files/98299740/download?download_frd=1&verifier=lingxHM99E583IsJQBGrCWcBnu4rziINkFj1rg5m",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299762,
+        "display_name": "ITSE 1311_Week1_F18_review.pdf",
+        "url": "https://collin.instructure.com/files/98299762/download?download_frd=1&verifier=z2UZ6XRM8aCUl1xu800Q69VPAWcfJjdgDays757x",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299798,
+        "display_name": "ITSE 1311_Week2_F18_review.pdf",
+        "url": "https://collin.instructure.com/files/98299798/download?download_frd=1&verifier=p3M8c4LhPPUVhYGrUluMaqqYHApZoHBqvCsvfOhY",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299713,
+        "display_name": "ITSE1311 Practice 10 Instructions.pdf",
+        "url": "https://collin.instructure.com/files/98299713/download?download_frd=1&verifier=DaSg9ptnahMJY6gtleWGW3wgh7cb2mqa3TBKGK3j",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299775,
+        "display_name": "ITSE1311 Practice 11 Instructions.pdf",
+        "url": "https://collin.instructure.com/files/98299775/download?download_frd=1&verifier=rPlqWXCkote0hCNI3DTQv0ctFd4CMlpmDOE9HOel",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299759,
+        "display_name": "ITSE1311_EXAM1_Review2018.pdf",
+        "url": "https://collin.instructure.com/files/98299759/download?download_frd=1&verifier=sfHGDu6LJWM8hSHPBK5kl6scQvzJ7ps0TBMnG9ut",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299839,
+        "display_name": "itse1311_exam2_review_S18.pdf",
+        "url": "https://collin.instructure.com/files/98299839/download?download_frd=1&verifier=lOUCt0Rj3GnNHMALGAFz8rRmkbUaRpBePxbK1Txb",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299808,
+        "display_name": "ITSE1311_Practice 7 Instructions_update.pdf",
+        "url": "https://collin.instructure.com/files/98299808/download?download_frd=1&verifier=wZ2zkCeQ8vAsdyf1zzQN1FO9cSCYbOpCZKBV2PAO",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299774,
+        "display_name": "ITSE1311_Practice_ResponsiveMedia.pdf",
+        "url": "https://collin.instructure.com/files/98299774/download?download_frd=1&verifier=lDvGmVtKkkyr1r7UkPYHFv4LFzRpA5gnu47cYcGq",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299854,
+        "display_name": "itse1311_practice_wk9.zip",
+        "url": "https://collin.instructure.com/files/98299854/download?download_frd=1&verifier=d9m7PSTitKLak6TCxK19VqK6cYUsb3gTQf2w8wnJ",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299738,
+        "display_name": "ITSE1311_Practice1_instructions_S19.pdf",
+        "url": "https://collin.instructure.com/files/98299738/download?download_frd=1&verifier=ZxWmNqfIHPHtpVYvCugmrpX6OuCsPbRh5aK9TYnb",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299862,
+        "display_name": "ITSE1311_Practice1_instructions_S25pdf.pdf",
+        "url": "https://collin.instructure.com/files/98299862/download?download_frd=1&verifier=tpQGJTfoTm3xOQv22SLYFuER22BQfu8aKDJ0yVse",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299807,
+        "display_name": "ITSE1311_Practice2_instructions_S19-1.pdf",
+        "url": "https://collin.instructure.com/files/98299807/download?download_frd=1&verifier=eNhm6ZCAdeuTPIupkoYfz1ViRKmdwdY5OgOL4NJr",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299864,
+        "display_name": "ITSE1311_Practice2_instructions_S19.pdf",
+        "url": "https://collin.instructure.com/files/98299864/download?download_frd=1&verifier=125iHXwWX05Gm5u0Mz0XVa68qbOL8J4bLNjtfJLk",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299791,
+        "display_name": "ITSE1311_Practice4_instructions.pdf",
+        "url": "https://collin.instructure.com/files/98299791/download?download_frd=1&verifier=d0hulWKWA68yjVrUQ3HtSa69lQ7I0q0YuxsfV6C0",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299745,
+        "display_name": "ITSE1311_Practice5_instructions_S19.pdf",
+        "url": "https://collin.instructure.com/files/98299745/download?download_frd=1&verifier=aPqt3m1ZdN9iiG3BATa0X14o9rmAqIewkfSGf050",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299873,
+        "display_name": "ITSE1311_Practice6_instructions_wout_images.pdf",
+        "url": "https://collin.instructure.com/files/98299873/download?download_frd=1&verifier=sYjkjgm7gtETUPstfAzqfmlpBFJL75J6KZ81CXNx",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299753,
+        "display_name": "ITSE1311_Practice6_instructions.pdf",
+        "url": "https://collin.instructure.com/files/98299753/download?download_frd=1&verifier=HRtdM1Fq1MywyFxzs0O9dblezkaVQOBTGqxpnd8K",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299796,
+        "display_name": "ITSE1311_Practice8_instructions.pdf",
+        "url": "https://collin.instructure.com/files/98299796/download?download_frd=1&verifier=K6I8WxRlv9PWqISlgmjDnFzpnCq4Mget7a2kBJtt",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299872,
+        "display_name": "ITSE1311_Practice9_instructions_S19.pdf",
+        "url": "https://collin.instructure.com/files/98299872/download?download_frd=1&verifier=3VI8VNQZsGwOSXPUK2APVjDA72tDaouopj5yuCcJ",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299748,
+        "display_name": "ITSE1311_sample_syllabus.docx",
+        "url": "https://collin.instructure.com/files/98299748/download?download_frd=1&verifier=8V36judmsmlTyOhtAoD1rj0vBuzLDB3KkGLRBQPs",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299801,
+        "display_name": "itse1311.sy1 20619.201920 .pdf",
+        "url": "https://collin.instructure.com/files/98299801/download?download_frd=1&verifier=pWAHd8seu040XLbENJW7LdQ7KevpaV97fce4BwJc",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299766,
+        "display_name": "itse1311.ww2 23443.201920.pdf",
+        "url": "https://collin.instructure.com/files/98299766/download?download_frd=1&verifier=oCSd0E8Dhh24j8uUKYo8f4OgqZCQxOG6gXzSpkAS",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299863,
+        "display_name": "JavaScript Introduction-1.pptx",
+        "url": "https://collin.instructure.com/files/98299863/download?download_frd=1&verifier=PZUwhOnfiMbwr7w71Q3qhiM2Ho1CIqCmRtmormqY",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299847,
+        "display_name": "JavaScript Introduction.pptx",
+        "url": "https://collin.instructure.com/files/98299847/download?download_frd=1&verifier=h1cMURVU0VX7BbExhvcEVzTltfr1qG6PJEWNtr3m",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299838,
+        "display_name": "javascript_practice_images.zip",
+        "url": "https://collin.instructure.com/files/98299838/download?download_frd=1&verifier=Fwhe61dSbzHXxVNkh22XVuk8KAvcqys5Vxayckyu",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299728,
+        "display_name": "Javascript2Practice.zip",
+        "url": "https://collin.instructure.com/files/98299728/download?download_frd=1&verifier=37CzQ6DZQNOpDKbOwkrR1zDyzRiSrWPupMORbYfv",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299715,
+        "display_name": "lab3_files.zip",
+        "url": "https://collin.instructure.com/files/98299715/download?download_frd=1&verifier=4kLbkhhg2lBeeUyRZo7lGFMwYD85FPaQAOQrNKM8",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299849,
+        "display_name": "legacy layout.pptx",
+        "url": "https://collin.instructure.com/files/98299849/download?download_frd=1&verifier=q3Z4hnF74sfRInLTuKHZyB41hpBUxN2McgPJPyYO",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299851,
+        "display_name": "m-5azz1W6UfYanXqWmiPbAM5YmLZ7rbZA1.mp4",
+        "url": "https://collin.instructure.com/files/98299851/download?download_frd=1&verifier=lyFdvLfAXa2M6KULh3R2OtSwGtECUmBm33aGD97f",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299771,
+        "display_name": "Media Queries and Multiple Style Sheets.pptx",
+        "url": "https://collin.instructure.com/files/98299771/download?download_frd=1&verifier=0TtdGxbD6QHuDmZP4Gf8LdpTdEQQFj6qB9EEYw3z",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299802,
+        "display_name": "media_practice.zip",
+        "url": "https://collin.instructure.com/files/98299802/download?download_frd=1&verifier=ec1xzY3LX971NEzJG1AMDocoZtjwCQoPvizFOt1j",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299758,
+        "display_name": "media.zip",
+        "url": "https://collin.instructure.com/files/98299758/download?download_frd=1&verifier=RrcxGfGskvg8fZ02bqtsCEpEghL95Sgnv6RKZaJq",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299809,
+        "display_name": "Mobile Website.pptx",
+        "url": "https://collin.instructure.com/files/98299809/download?download_frd=1&verifier=78CAwWPJ0eKo3Yno4B9OxK6KtPQmCbWTg4LOK6SP",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299726,
+        "display_name": "mod3_q1_screenshot.PNG",
+        "url": "https://collin.instructure.com/files/98299726/download?download_frd=1&verifier=zNyOXJX8kC2dfUsY9F4OMvUEFzGhVlUZjH7xXAxs",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299789,
+        "display_name": "mod3_q1bscreenshot.PNG",
+        "url": "https://collin.instructure.com/files/98299789/download?download_frd=1&verifier=b6lBFrgh4YG9y4OsS8JuYJ7iOpkHqF3j560JXioP",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299767,
+        "display_name": "mod3_skill_Q1_start.zip",
+        "url": "https://collin.instructure.com/files/98299767/download?download_frd=1&verifier=jgekhVx3LF8fxtpHtFX9MlvHUJsdHC7sqZ0p9odo",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299799,
+        "display_name": "mod4_q1_image.png",
+        "url": "https://collin.instructure.com/files/98299799/download?download_frd=1&verifier=Jbes41Fd7zy1SebmqhuBBQpo9QnTIEFHapzDjcYM",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299821,
+        "display_name": "mod4_q2_image.png",
+        "url": "https://collin.instructure.com/files/98299821/download?download_frd=1&verifier=1BIIiIfS1CQ2pyLhtsKx9ol8OS59WPXlV2EPHiO6",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299786,
+        "display_name": "mod4_q3_image.png",
+        "url": "https://collin.instructure.com/files/98299786/download?download_frd=1&verifier=5EgZfCFvO9FVlntMDLdkoDBn0yr8DhV4nobXu5LF",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299757,
+        "display_name": "mod5_media_files.zip",
+        "url": "https://collin.instructure.com/files/98299757/download?download_frd=1&verifier=xI2lkFVHC5BM6v4VuYoWaqCtO9fyRnYailPCnQpm",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299869,
+        "display_name": "More CSS.pptx",
+        "url": "https://collin.instructure.com/files/98299869/download?download_frd=1&verifier=pyqQAceU3hPZCXJYHnROXTLT5xuLQWFo3Kbt7V1k",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299777,
+        "display_name": "multipleStyleSheets.pptx",
+        "url": "https://collin.instructure.com/files/98299777/download?download_frd=1&verifier=FEVcKCZ8g2CIC0VbP57RAw6jzHGJYUcuiDPLqDWt",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299794,
+        "display_name": "Notes_layout_float.docx",
+        "url": "https://collin.instructure.com/files/98299794/download?download_frd=1&verifier=JnTLcpsl49vMt5RarKPslmFJV5P4izTo6plT9lE5",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299815,
+        "display_name": "Notes_layout_float.pdf",
+        "url": "https://collin.instructure.com/files/98299815/download?download_frd=1&verifier=8l3bLR3UzHhWFX2SGlvI1BpRygD2ZaoiDOt4HyiN",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299735,
+        "display_name": "position_practice_start-1.html.zip",
+        "url": "https://collin.instructure.com/files/98299735/download?download_frd=1&verifier=RGoCiotyXXSXd31bAXpnTObyldMvzcHtbg89Is0r",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299737,
+        "display_name": "position_practice_start.html.zip",
+        "url": "https://collin.instructure.com/files/98299737/download?download_frd=1&verifier=dIBCTZw5jU15DA2z0sEU0OQX3NdDVjK14OGsutzn",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299744,
+        "display_name": "Positioning.pptx",
+        "url": "https://collin.instructure.com/files/98299744/download?download_frd=1&verifier=mfiryUkYzsciKBDlcMMCIOCnBU2VjGQUuDbtnkcz",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299833,
+        "display_name": "Practice 3 Files.zip",
+        "url": "https://collin.instructure.com/files/98299833/download?download_frd=1&verifier=QyzLOmepdVI0oUb9MTQaauqU9ZBJuIwpgQEgQ16H",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299836,
+        "display_name": "Practice 4 ITSE 1311-1.zip",
+        "url": "https://collin.instructure.com/files/98299836/download?download_frd=1&verifier=ZuijEjGeNlApYTdtbLWqhOp7y3T7Rui7w6w5Hltj",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299830,
+        "display_name": "Practice 4 ITSE 1311.zip",
+        "url": "https://collin.instructure.com/files/98299830/download?download_frd=1&verifier=WkX7BSdcNWIPNwStHL0K1iG0qKgE1CVrAwfI6V2R",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299829,
+        "display_name": "Practice 5 ITSE 1311_start.zip",
+        "url": "https://collin.instructure.com/files/98299829/download?download_frd=1&verifier=n6lS1BHOStiskNIxEqCsxHld2DIWTAzmM7u3lK4A",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299785,
+        "display_name": "Practice 6 ITSE1311_start.zip",
+        "url": "https://collin.instructure.com/files/98299785/download?download_frd=1&verifier=UPtg12p6vSkraMD3IVWlS5JLPxP5CFOS0cQQQjbd",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299783,
+        "display_name": "Practice 7 Instructions.pdf",
+        "url": "https://collin.instructure.com/files/98299783/download?download_frd=1&verifier=JQ6GNsl5GxmRZ5UtgYjtU7RRw2AMumBzLTNQPBOI",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299804,
+        "display_name": "Practice 7 ITSE 1311.zip",
+        "url": "https://collin.instructure.com/files/98299804/download?download_frd=1&verifier=NgGQkwlVwgvwRuyIezwp5HoiH5bnEGfhDBgudE4Q",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299721,
+        "display_name": "Practice 9 ITSE1311_start-1.zip",
+        "url": "https://collin.instructure.com/files/98299721/download?download_frd=1&verifier=6d0cZdQN41MJ0O48OSBrGUolGlQjzZiCmydKujzx",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299870,
+        "display_name": "PracticeWk9_media_queries.pdf",
+        "url": "https://collin.instructure.com/files/98299870/download?download_frd=1&verifier=dSfhYS4gBKFcffmthbI6uRGoiubHPblAp0O5Qdrw",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299811,
+        "display_name": "Preferred-2C.jpeg",
+        "url": "https://collin.instructure.com/files/98299811/download?download_frd=1&verifier=XU7INjC6Nn5g7An587w9God9HzNR2IoTzCgQuDQe",
+        "folder_id": 9635140
+      },
+      {
+        "id": 98299814,
+        "display_name": "pumpkin_pics.zip",
+        "url": "https://collin.instructure.com/files/98299814/download?download_frd=1&verifier=no02cAm0WrQV7glcjoCcyxBwtro3TyUErcnlgkB6",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299827,
+        "display_name": "pumpkins.zip",
+        "url": "https://collin.instructure.com/files/98299827/download?download_frd=1&verifier=GsBTcs9a26uAZRTNYJieqyY7pM2bXjPXXLYpgQye",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299856,
+        "display_name": "pumpkinscss.pdf",
+        "url": "https://collin.instructure.com/files/98299856/download?download_frd=1&verifier=VbiAycFE3Kuaon2nSnqyCYDdNNX3MRTz22lBaQJq",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299756,
+        "display_name": "q1_mod5.html",
+        "url": "https://collin.instructure.com/files/98299756/download?download_frd=1&verifier=DnCG267aqVoxlMquJjfVEgQFcf1PFyXuNgElkg5h",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299800,
+        "display_name": "q1bFinal_upload.png",
+        "url": "https://collin.instructure.com/files/98299800/download?download_frd=1&verifier=JC2ubj2SjKYCH3evVydaRrVSzgz5N71WEFlfWgJg",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299725,
+        "display_name": "q1btravelTipAir.html",
+        "url": "https://collin.instructure.com/files/98299725/download?download_frd=1&verifier=KG1HqqzY9xhJZTYEe4nRcu1zxxEKZ2oPPxQLJAF4",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299733,
+        "display_name": "q1bzip.zip",
+        "url": "https://collin.instructure.com/files/98299733/download?download_frd=1&verifier=J8MzKeC4FJGgHcgwosP3CxdC5EFsQUiOP7GLgzh1",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299739,
+        "display_name": "q1Final_upload.png",
+        "url": "https://collin.instructure.com/files/98299739/download?download_frd=1&verifier=iOmCC7o9jJ5WMhVR2KiWeOmxQpXwnRigY79coDfl",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299750,
+        "display_name": "q1travelTipAir.html",
+        "url": "https://collin.instructure.com/files/98299750/download?download_frd=1&verifier=Qfg8vSwW5c5r2235tdhlZHCgQHfVFbJ95QblLwIs",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299747,
+        "display_name": "q1zip.zip",
+        "url": "https://collin.instructure.com/files/98299747/download?download_frd=1&verifier=h95Ij6Izyylfo0N87VflBS07V7XsUPc4yE2yUR5Z",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299790,
+        "display_name": "q2_mod5.html",
+        "url": "https://collin.instructure.com/files/98299790/download?download_frd=1&verifier=9D9E6S3COxhO9Ml40rKiR06g2I5WWvSYpNCLVASK",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299729,
+        "display_name": "q2travelTipCar.html",
+        "url": "https://collin.instructure.com/files/98299729/download?download_frd=1&verifier=YIlvKhz1ywafZSgjUqaCQriAXyoMf9CsdNdwKoZ5",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299787,
+        "display_name": "q2zip.zip",
+        "url": "https://collin.instructure.com/files/98299787/download?download_frd=1&verifier=YFDO4LykTE1ldjohDBCGIpHB6bZxvsOMotGcUEBp",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299845,
+        "display_name": "q3travelTipInternational.html",
+        "url": "https://collin.instructure.com/files/98299845/download?download_frd=1&verifier=NohrnO0kGq9dPT7p6EZejC6hmwtIsU2uJcmPsBTm",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299834,
+        "display_name": "q3zip.zip",
+        "url": "https://collin.instructure.com/files/98299834/download?download_frd=1&verifier=a8UUt2rW7Cy0JiTUJS0th9bIC6K1lkVi6XHSJe2e",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299788,
+        "display_name": "redbud_small.jpg",
+        "url": "https://collin.instructure.com/files/98299788/download?download_frd=1&verifier=pyY6UAh26FBWN7wanVlMGG6iLpZKaxxDGs9HdUOE",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299743,
+        "display_name": "redcanyon_stream.jpg",
+        "url": "https://collin.instructure.com/files/98299743/download?download_frd=1&verifier=Rca8A2BNXZKXIjhcDWGjih6s8ZWheJxZMBLAJ3K6",
+        "folder_id": 9635128
+      },
+      {
+        "id": 98299871,
+        "display_name": "Responsive Web.pptx",
+        "url": "https://collin.instructure.com/files/98299871/download?download_frd=1&verifier=yCECUbUco8QtUeLT6ZLFsODK9VH0BFr8mpLtRfGV",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299751,
+        "display_name": "screen_shot_solution.png",
+        "url": "https://collin.instructure.com/files/98299751/download?download_frd=1&verifier=rOAfWTaIqvP3ptqRdTDRsnUHpzaeN8bBEibPHWPU",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299825,
+        "display_name": "seaShell.jpg",
+        "url": "https://collin.instructure.com/files/98299825/download?download_frd=1&verifier=CHIjN89coCzBHEHydDOU1m9zjP34fDHK29KmHsYp",
+        "folder_id": 9635127
+      },
+      {
+        "id": 98299820,
+        "display_name": "short_tutorial3.pptx",
+        "url": "https://collin.instructure.com/files/98299820/download?download_frd=1&verifier=jKR1OHFTO4VW459bmFhl1wWQBkW5B0CrkL3rnLmQ",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299741,
+        "display_name": "snow_dog.png",
+        "url": "https://collin.instructure.com/files/98299741/download?download_frd=1&verifier=BzuIFx8Lckck2cd3xJYPZXjZBFcQcPjUwiCnmK0r",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299846,
+        "display_name": "snow_images.zip",
+        "url": "https://collin.instructure.com/files/98299846/download?download_frd=1&verifier=asflEHFceTsqYEzeNJeJq54V96iEx1o2fKzASSc6",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299850,
+        "display_name": "table practice.html.pdf",
+        "url": "https://collin.instructure.com/files/98299850/download?download_frd=1&verifier=eRQgPERnqB2jWVqpMfjupSNMxTI9MeeHQGIqeXLx",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299776,
+        "display_name": "table_practice.pdf",
+        "url": "https://collin.instructure.com/files/98299776/download?download_frd=1&verifier=ICSIA968YGULSTCkf2svB4LSyZFN4PuwdxejT8qb",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299806,
+        "display_name": "the crystal egg.txt",
+        "url": "https://collin.instructure.com/files/98299806/download?download_frd=1&verifier=znQNikoU8HpMysz0JWDUp0ctRIM4QgVrhxVjYbUN",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299843,
+        "display_name": "times.png",
+        "url": "https://collin.instructure.com/files/98299843/download?download_frd=1&verifier=Psql94K017hxuvXlGROn25VSEXxNav8tll20YNFG",
+        "folder_id": 9635126
+      },
+      {
+        "id": 98299831,
+        "display_name": "tips.pdf",
+        "url": "https://collin.instructure.com/files/98299831/download?download_frd=1&verifier=BGvBE7D9dr4iJ0NkNNAE05CqchbkTmw45CsZpCqh",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299734,
+        "display_name": "tipsCSS.pdf",
+        "url": "https://collin.instructure.com/files/98299734/download?download_frd=1&verifier=aDuwcfXSw4TtHYVok8CkaqeuG8j2zFGwfC7Ulcab",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299853,
+        "display_name": "tulip_moonculprit.jpg",
+        "url": "https://collin.instructure.com/files/98299853/download?download_frd=1&verifier=cJbRypDCTvtMtbfSmjcdG6DAcW5BvYn5EU36hnrS",
+        "folder_id": 9635123
+      },
+      {
+        "id": 98299712,
+        "display_name": "voting.html.pdf",
+        "url": "https://collin.instructure.com/files/98299712/download?download_frd=1&verifier=AimZSEASXcyUpZmmeIacUCoJ84WLtx3kJjq271Ex",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299866,
+        "display_name": "Web, Internet and HTML.pptx",
+        "url": "https://collin.instructure.com/files/98299866/download?download_frd=1&verifier=dLweL84f7lpru00SBMIlgbNa4f4PQF9SQKqr9IPz",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299840,
+        "display_name": "Week 4 Review.pdf",
+        "url": "https://collin.instructure.com/files/98299840/download?download_frd=1&verifier=oeFZDewYYOzDVV6SF29DxqhHRdDoc12XMoDvpXWw",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299812,
+        "display_name": "wk2_start_itse1311.zip",
+        "url": "https://collin.instructure.com/files/98299812/download?download_frd=1&verifier=1Af4OdZz9vcR2TkuTywkQwgchDj1dwxKRbPiEuzi",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299752,
+        "display_name": "wk3_start_itse1311.zip",
+        "url": "https://collin.instructure.com/files/98299752/download?download_frd=1&verifier=XuOcFF309vbmUBMNJEdlDYSHpa0shSvk7SuK5D9p",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299828,
+        "display_name": "wk4_start_itse1311.zip",
+        "url": "https://collin.instructure.com/files/98299828/download?download_frd=1&verifier=f3RplvOatoQuVL2OEJ1S82qsR2uY3C1qDKSsnF4G",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299841,
+        "display_name": "ZippingDirections.pdf",
+        "url": "https://collin.instructure.com/files/98299841/download?download_frd=1&verifier=FRNrxVs2OLFejU3m3toKN34P8ciKrnjSXxjuC1MD",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299842,
+        "display_name": "zombie_start.zip",
+        "url": "https://collin.instructure.com/files/98299842/download?download_frd=1&verifier=HIfz3qQVYXWN3mJrLQlbKCXcvrFKaCOQ8RXw1DfX",
+        "folder_id": 9635122
+      },
+      {
+        "id": 98299795,
+        "display_name": "zombie.zip",
+        "url": "https://collin.instructure.com/files/98299795/download?download_frd=1&verifier=KTS4EGw3tivJbpGtjujHRafX64293zwst22tCzeW",
+        "folder_id": 9635122
+      }
+    ],
+    "quizzes": [
+      {
+        "id": 2930629,
+        "title": "CSS Legacy Layout Quiz (activity)",
+        "description": "<p>10 questions, 15 minutes to complete, 2 attempts</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930629"
+      },
+      {
+        "id": 2930637,
+        "title": "CSS Multimedia and Animation Quiz (activity)",
+        "description": "<p>5 questions for 5 points. 10 minutes and 2 attempts.</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930637"
+      },
+      {
+        "id": 2930641,
+        "title": "CSS Responsive Layout Quiz (activity)",
+        "description": "<p>10 questions, 15 minutes, 2 attempts.</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930641"
+      },
+      {
+        "id": 2930631,
+        "title": "Exam 1--Week 1 to Week 5",
+        "description": "<p>Once opened the exam must be completed in that session.</p>\n<p>You have 1 attempt, 60 minutes to complete and 25 questions.</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930631"
+      },
+      {
+        "id": 2930639,
+        "title": "Exam 2--Layout and Multimedia",
+        "description": "<p>25 questions, 60 minutes, 1 attempt.</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930639"
+      },
+      {
+        "id": 2930632,
+        "title": "Exam 3- Forms, XML and JavaScript",
+        "description": "<p>25 questions, 1 attempt, 60 minutes.</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930632"
+      },
+      {
+        "id": 2930642,
+        "title": "Quiz--XML (OPTIONAL) Makeup Points for quizzes",
+        "description": "<p>5 questions, 10 minutes, 2 attempts. Optional. Used to makeup missed quiz points, is not a bonus.</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930642"
+      },
+      {
+        "id": 2930635,
+        "title": "Quiz-HTML Forms",
+        "description": "<p>5 questions, 2 attempts, 10 minutes and worth 5 points</p>",
+        "html_url": "https://collin.instructure.com/courses/1005731/quizzes/2930635"
+      }
+    ],
+    "discussions": [
+      {
+        "id": 5066740,
+        "title": "About Me - Christine Groffie ",
+        "message": "<p><span>Hi there, I'm Chrisine Groffie (pronounced grow-fee).&nbsp; I'm currently pursuing a certificate in web development.&nbsp; I have a bachelor's degree from the Art Institute of Colorado, where I studied fashion design and business. </span></p>\n<p><span>My favorite websites are Amazon and Etsy, probably because that's where I'm usually shopping. </span></p>\n<p><span>I love Texas County music, especially Josh Abbott Band. I also listen to singer/songwriter and electronic music. </span></p>\n<p><span>If I could have one superpower it would be to teleport to different places in the world. </span></p>"
+      },
+      {
+        "id": 5066738,
+        "title": "About me Quadrey Evans",
+        "message": "<p>Good Afternoon My name is Quadrey Evans</p>\n<p>My major is E-Business Dev Mobile Applicat</p>\n<p>Favorite music is Rap and R&amp;B</p>\n<p>Any superpower would be super speed <span style=\"background-color: #ff0000;\">Flash</span> fan</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>"
+      },
+      {
+        "id": 5066750,
+        "title": "HTML5 Form Resources",
+        "message": "<p><span>Locate an online tutorial or video (youTube, etc..) on creating HTML5 forms.</span><br><span>a). URL</span><br><span>b). name of site</span><br><span>c). what is available on the site?</span><br><span>d). how useful is the site?</span><br><br><span>You need to check to make certain the site hasn't already been posted. If it has...you need to find another site. The first one to post a site gets credit for the resource.</span></p>"
+      }
+    ]
+  }
+}
